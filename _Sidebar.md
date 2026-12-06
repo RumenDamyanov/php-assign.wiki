@@ -1,6 +1,9 @@
 ## php-assign
 
 - [Home](Home)
-- [Examples](Examples)
+- [Installation](Installation)
+- [Quick start](Quick-Start)
 - [Solvers](Solvers)
+- [Costs](Costs)
+- [Examples](Examples)
 - [Development](Development)
